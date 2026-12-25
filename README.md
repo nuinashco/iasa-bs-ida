@@ -1,6 +1,6 @@
-# Data Mining Labs
+# Intelligent Data Analysis Labs
 
-This repository contains laboratory works for the university **Data Mining** course, focusing on machine learning methods using the Scikit-Learn library in Python. The course covers the basics of shallow learning, including decision trees, support vector machines, ensemble methods, and more.
+This repository contains laboratory works for the university **Intelligent Data Analysis** (Інтелектуальний аналіз даних, ІАД) course, focusing on machine learning methods using the Scikit-Learn library in Python. The course covers the basics of shallow learning, including decision trees, support vector machines, ensemble methods, and more.
 
 ## Laboratory Topics
 
